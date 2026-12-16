@@ -59,6 +59,126 @@
 			}
 		]
 	},
+	"hue_color_wheel_sync_95": {
+		"description": "Uses a scaled hue value (realHue / 360 * 254).",
+		"minValue": 0,
+		"maxValue": 255,
+		"unsigned": true,
+		"options": [
+			{
+				"label": "White",
+				"value": 0
+			},
+			{
+				"label": "Orange",
+				"value": 7
+			},
+			{
+				"label": "Lemon",
+				"value": 28
+			},
+			{
+				"label": "Lime",
+				"value": 64
+			},
+			{
+				"label": "Green",
+				"value": 85
+			},
+			{
+				"label": "Teal",
+				"value": 106
+			},
+			{
+				"label": "Cyan",
+				"value": 127
+			},
+			{
+				"label": "Aqua",
+				"value": 148
+			},
+			{
+				"label": "Blue",
+				"value": 170
+			},
+			{
+				"label": "Violet",
+				"value": 190
+			},
+			{
+				"label": "Magenta",
+				"value": 212
+			},
+			{
+				"label": "Pink",
+				"value": 234
+			},
+			{
+				"label": "Sync with Parameter 95",
+				"value": 255
+			}
+		]
+	},
+	"hue_color_wheel_sync_96": {
+		"description": "Uses a scaled hue value (realHue / 360 * 254).",
+		"minValue": 0,
+		"maxValue": 255,
+		"unsigned": true,
+		"options": [
+			{
+				"label": "White",
+				"value": 0
+			},
+			{
+				"label": "Orange",
+				"value": 7
+			},
+			{
+				"label": "Lemon",
+				"value": 28
+			},
+			{
+				"label": "Lime",
+				"value": 64
+			},
+			{
+				"label": "Green",
+				"value": 85
+			},
+			{
+				"label": "Teal",
+				"value": 106
+			},
+			{
+				"label": "Cyan",
+				"value": 127
+			},
+			{
+				"label": "Aqua",
+				"value": 148
+			},
+			{
+				"label": "Blue",
+				"value": 170
+			},
+			{
+				"label": "Violet",
+				"value": 190
+			},
+			{
+				"label": "Magenta",
+				"value": 212
+			},
+			{
+				"label": "Pink",
+				"value": 234
+			},
+			{
+				"label": "Sync with Parameter 96",
+				"value": 255
+			}
+		]
+	},
 	"dimming_speed_0_255_sync_1": {
 		"description": "5-100 = 100 ms (500 ms - 10 seconds); 101-160 = seconds (minus 100); 161-254 = minutes (minus 160)",
 		"valueSize": 1,
@@ -290,6 +410,40 @@
 			{
 				"label": "Clear",
 				"value": 255
+			}
+		]
+	},
+	"led_intensity_0_101_sync_97": {
+		"valueSize": 1,
+		"minValue": 0,
+		"maxValue": 101,
+		"defaultValue": 101,
+		"unsigned": true,
+		"options": [
+			{
+				"label": "Off",
+				"value": 0
+			},
+			{
+				"label": "Sync with Parameter 97",
+				"value": 101
+			}
+		]
+	},
+	"led_intensity_0_101_sync_98": {
+		"valueSize": 1,
+		"minValue": 0,
+		"maxValue": 101,
+		"defaultValue": 101,
+		"unsigned": true,
+		"options": [
+			{
+				"label": "Off",
+				"value": 0
+			},
+			{
+				"label": "Sync with Parameter 98",
+				"value": 101
 			}
 		]
 	},
