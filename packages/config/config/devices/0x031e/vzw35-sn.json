@@ -406,10 +406,140 @@
 		},
 		{
 			"#": "60",
+			"$if": "firmwareVersion < 1.1",
+			"label": "Default LED1 Color While On",
+			"description": "Uses a scaled hue value (realHue / 360 * 254).",
+			"valueSize": 1,
+			"minValue": 0,
+			"maxValue": 255,
+			"defaultValue": 255,
+			"unsigned": true,
+			"options": [
+				{
+					"label": "Red",
+					"value": 0
+				},
+				{
+					"label": "Orange",
+					"value": 7
+				},
+				{
+					"label": "Lemon",
+					"value": 28
+				},
+				{
+					"label": "Lime",
+					"value": 64
+				},
+				{
+					"label": "Green",
+					"value": 85
+				},
+				{
+					"label": "Teal",
+					"value": 106
+				},
+				{
+					"label": "Cyan",
+					"value": 127
+				},
+				{
+					"label": "Aqua",
+					"value": 148
+				},
+				{
+					"label": "Blue",
+					"value": 170
+				},
+				{
+					"label": "Violet",
+					"value": 190
+				},
+				{
+					"label": "Magenta",
+					"value": 212
+				},
+				{
+					"label": "Pink",
+					"value": 234
+				},
+				{
+					"label": "Sync with Parameter 95",
+					"value": 255
+				}
+			]
+		},
+		{
+			"#": "60",
 			"$import": "templates/inovelli_templates.json#hue_color_wheel_sync_95",
 			"label": "Default LED1 Color While On",
 			"valueSize": 1,
 			"defaultValue": 255
+		},
+		{
+			"#": "61",
+			"$if": "firmwareVersion < 1.1",
+			"label": "Default LED1 Color While Off",
+			"description": "Uses a scaled hue value (realHue / 360 * 254).",
+			"valueSize": 1,
+			"minValue": 0,
+			"maxValue": 255,
+			"defaultValue": 255,
+			"unsigned": true,
+			"options": [
+				{
+					"label": "Red",
+					"value": 0
+				},
+				{
+					"label": "Orange",
+					"value": 7
+				},
+				{
+					"label": "Lemon",
+					"value": 28
+				},
+				{
+					"label": "Lime",
+					"value": 64
+				},
+				{
+					"label": "Green",
+					"value": 85
+				},
+				{
+					"label": "Teal",
+					"value": 106
+				},
+				{
+					"label": "Cyan",
+					"value": 127
+				},
+				{
+					"label": "Aqua",
+					"value": 148
+				},
+				{
+					"label": "Blue",
+					"value": 170
+				},
+				{
+					"label": "Violet",
+					"value": 190
+				},
+				{
+					"label": "Magenta",
+					"value": 212
+				},
+				{
+					"label": "Pink",
+					"value": 234
+				},
+				{
+					"label": "Sync with Parameter 96",
+					"value": 255
+				}
+			]
 		},
 		{
 			"#": "61",
@@ -450,10 +580,20 @@
 		},
 		{
 			"#": "65",
+			"$import": "#paramInformation/60",
+			"label": "Default LED2 Color While On"
+		},
+		{
+			"#": "65",
 			"$import": "templates/inovelli_templates.json#hue_color_wheel_sync_95",
 			"label": "Default LED2 Color While On",
 			"valueSize": 1,
 			"defaultValue": 255
+		},
+		{
+			"#": "66",
+			"$import": "#paramInformation/61",
+			"label": "Default LED2 Color While Off"
 		},
 		{
 			"#": "66",
@@ -494,10 +634,20 @@
 		},
 		{
 			"#": "70",
+			"$import": "#paramInformation/60",
+			"label": "Default LED3 Color While On"
+		},
+		{
+			"#": "70",
 			"$import": "templates/inovelli_templates.json#hue_color_wheel_sync_95",
 			"label": "Default LED3 Color While On",
 			"valueSize": 1,
 			"defaultValue": 255
+		},
+		{
+			"#": "71",
+			"$import": "#paramInformation/61",
+			"label": "Default LED3 Color While Off"
 		},
 		{
 			"#": "71",
@@ -538,10 +688,20 @@
 		},
 		{
 			"#": "75",
+			"$import": "#paramInformation/60",
+			"label": "Default LED4 Color While On"
+		},
+		{
+			"#": "75",
 			"$import": "templates/inovelli_templates.json#hue_color_wheel_sync_95",
 			"label": "Default LED4 Color While On",
 			"valueSize": 1,
 			"defaultValue": 255
+		},
+		{
+			"#": "76",
+			"$import": "#paramInformation/61",
+			"label": "Default LED4 Color While Off"
 		},
 		{
 			"#": "76",
@@ -582,10 +742,20 @@
 		},
 		{
 			"#": "80",
+			"$import": "#paramInformation/60",
+			"label": "Default LED5 Color While On"
+		},
+		{
+			"#": "80",
 			"$import": "templates/inovelli_templates.json#hue_color_wheel_sync_95",
 			"label": "Default LED5 Color While On",
 			"valueSize": 1,
 			"defaultValue": 255
+		},
+		{
+			"#": "81",
+			"$import": "#paramInformation/61",
+			"label": "Default LED5 Color While Off"
 		},
 		{
 			"#": "81",
@@ -626,10 +796,20 @@
 		},
 		{
 			"#": "85",
+			"$import": "#paramInformation/60",
+			"label": "Default LED6 Color While On"
+		},
+		{
+			"#": "85",
 			"$import": "templates/inovelli_templates.json#hue_color_wheel_sync_95",
 			"label": "Default LED6 Color While On",
 			"valueSize": 1,
 			"defaultValue": 255
+		},
+		{
+			"#": "86",
+			"$import": "#paramInformation/61",
+			"label": "Default LED6 Color While Off"
 		},
 		{
 			"#": "86",
@@ -670,10 +850,20 @@
 		},
 		{
 			"#": "90",
+			"$import": "#paramInformation/60",
+			"label": "Default LED7 Color While On"
+		},
+		{
+			"#": "90",
 			"$import": "templates/inovelli_templates.json#hue_color_wheel_sync_95",
 			"label": "Default LED7 Color While On",
 			"valueSize": 1,
 			"defaultValue": 255
+		},
+		{
+			"#": "91",
+			"$import": "#paramInformation/61",
+			"label": "Default LED7 Color While Off"
 		},
 		{
 			"#": "91",
