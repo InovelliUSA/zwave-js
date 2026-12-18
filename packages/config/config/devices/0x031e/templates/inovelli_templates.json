@@ -70,6 +70,10 @@
 				"value": 0
 			},
 			{
+				"label": "Red",
+				"value": 1
+			},
+			{
 				"label": "Orange",
 				"value": 7
 			},
@@ -128,6 +132,10 @@
 			{
 				"label": "White",
 				"value": 0
+			},
+			{
+				"label": "Red",
+				"value": 1
 			},
 			{
 				"label": "Orange",
