@@ -1,7 +1,7 @@
 {
 	"manufacturer": "Inovelli",
 	"manufacturerId": "0x031e",
-	"label": "VZW36-SN",
+	"label": "VZW36",
 	"description": "Fan/Light Canopy Module",
 	"devices": [
 		{
