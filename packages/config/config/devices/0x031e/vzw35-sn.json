@@ -414,6 +414,8 @@
 			"maxValue": 255,
 			"defaultValue": 255,
 			"unsigned": true,
+			//These options are stored here instead of inovelli_templates because
+			//they only exist on this device due to a firmware bug.
 			"options": [
 				{
 					"label": "Red",
@@ -486,6 +488,8 @@
 			"maxValue": 255,
 			"defaultValue": 255,
 			"unsigned": true,
+			//These options are stored here instead of inovelli_templates because
+			//they only exist on this device due to a firmware bug.
 			"options": [
 				{
 					"label": "Red",
@@ -585,6 +589,7 @@
 		},
 		{
 			"#": "65",
+			//This is needed because $import above includes "$if": "firmwareVersion < 1.1"
 			"$import": "templates/inovelli_templates.json#hue_color_wheel_sync_95",
 			"label": "Default LED2 Color While On",
 			"valueSize": 1,
@@ -597,6 +602,7 @@
 		},
 		{
 			"#": "66",
+			//This is needed because $import above includes "$if": "firmwareVersion < 1.1"
 			"$import": "templates/inovelli_templates.json#hue_color_wheel_sync_96",
 			"label": "Default LED2 Color While Off",
 			"valueSize": 1,
@@ -639,6 +645,7 @@
 		},
 		{
 			"#": "70",
+			//This is needed because $import above includes "$if": "firmwareVersion < 1.1"
 			"$import": "templates/inovelli_templates.json#hue_color_wheel_sync_95",
 			"label": "Default LED3 Color While On",
 			"valueSize": 1,
@@ -651,6 +658,7 @@
 		},
 		{
 			"#": "71",
+			//This is needed because $import above includes "$if": "firmwareVersion < 1.1"
 			"$import": "templates/inovelli_templates.json#hue_color_wheel_sync_96",
 			"label": "Default LED3 Color While Off",
 			"valueSize": 1,
@@ -693,6 +701,7 @@
 		},
 		{
 			"#": "75",
+			//This is needed because $import above includes "$if": "firmwareVersion < 1.1"
 			"$import": "templates/inovelli_templates.json#hue_color_wheel_sync_95",
 			"label": "Default LED4 Color While On",
 			"valueSize": 1,
@@ -705,6 +714,7 @@
 		},
 		{
 			"#": "76",
+			//This is needed because $import above includes "$if": "firmwareVersion < 1.1"
 			"$import": "templates/inovelli_templates.json#hue_color_wheel_sync_96",
 			"label": "Default LED4 Color While Off",
 			"valueSize": 1,
@@ -747,6 +757,7 @@
 		},
 		{
 			"#": "80",
+			//This is needed because $import above includes "$if": "firmwareVersion < 1.1"
 			"$import": "templates/inovelli_templates.json#hue_color_wheel_sync_95",
 			"label": "Default LED5 Color While On",
 			"valueSize": 1,
@@ -759,6 +770,7 @@
 		},
 		{
 			"#": "81",
+			//This is needed because $import above includes "$if": "firmwareVersion < 1.1"
 			"$import": "templates/inovelli_templates.json#hue_color_wheel_sync_96",
 			"label": "Default LED5 Color While Off",
 			"valueSize": 1,
@@ -801,6 +813,7 @@
 		},
 		{
 			"#": "85",
+			//This is needed because $import above includes "$if": "firmwareVersion < 1.1"
 			"$import": "templates/inovelli_templates.json#hue_color_wheel_sync_95",
 			"label": "Default LED6 Color While On",
 			"valueSize": 1,
@@ -813,6 +826,7 @@
 		},
 		{
 			"#": "86",
+			//This is needed because $import above includes "$if": "firmwareVersion < 1.1"
 			"$import": "templates/inovelli_templates.json#hue_color_wheel_sync_96",
 			"label": "Default LED6 Color While Off",
 			"valueSize": 1,
@@ -855,6 +869,7 @@
 		},
 		{
 			"#": "90",
+			//This is needed because $import above includes "$if": "firmwareVersion < 1.1"
 			"$import": "templates/inovelli_templates.json#hue_color_wheel_sync_95",
 			"label": "Default LED7 Color While On",
 			"valueSize": 1,
@@ -867,6 +882,7 @@
 		},
 		{
 			"#": "91",
+			//This is needed because $import above includes "$if": "firmwareVersion < 1.1"
 			"$import": "templates/inovelli_templates.json#hue_color_wheel_sync_96",
 			"label": "Default LED7 Color While Off",
 			"valueSize": 1,
