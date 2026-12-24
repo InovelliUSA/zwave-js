@@ -1085,6 +1085,17 @@
 			"defaultValue": 0
 		}
 	],
+	"scenes": {
+		"1": {
+			"label": "Lower Paddle"
+		},
+		"2": {
+			"label": "Upper Paddle"
+		},
+		"3": {
+			"label": "Config Button"
+		}
+	},
 	"metadata": {
 		"inclusion": "Triple-click config button",
 		"exclusion": "Triple-click config button",
