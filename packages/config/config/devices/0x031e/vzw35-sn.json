@@ -122,7 +122,7 @@
 		},
 		{
 			"#": "9",
-			"$if": "firmwareVersion < 1.1",
+			"$if": "firmwareVersion < 1.0.1",
 			"label": "Minimum Level",
 			"valueSize": 1,
 			"minValue": 1,
@@ -132,6 +132,7 @@
 		{
 			"#": "9",
 			"label": "Minimum Level",
+			"description": "Level 0 still turns the fan off in normal speed control mode.",
 			"valueSize": 1,
 			"minValue": 1,
 			"maxValue": 99,
@@ -139,7 +140,7 @@
 		},
 		{
 			"#": "10",
-			"$if": "firmwareVersion < 1.1",
+			"$if": "firmwareVersion < 1.0.1",
 			"label": "Maximum Level",
 			"valueSize": 1,
 			"minValue": 1,
@@ -149,6 +150,7 @@
 		{
 			"#": "10",
 			"label": "Maximum Level",
+			"description": "Level 0 still turns the fan off in normal speed control mode.",
 			"valueSize": 1,
 			"minValue": 1,
 			"maxValue": 99,
@@ -212,10 +214,29 @@
 		},
 		{
 			"#": "21",
+			"$if": "firmwareVersion < 1.0.1",
 			"label": "Power Type",
 			"valueSize": 1,
 			"defaultValue": 1,
 			"readOnly": true,
+			"allowManualEntry": false,
+			"options": [
+				{
+					"label": "Non-Neutral",
+					"value": 0
+				},
+				{
+					"label": "Neutral",
+					"value": 1
+				}
+			]
+		},
+		{
+			"#": "21",
+			"label": "Power Type",
+			"description": "The setting takes effect immediately and is saved across power cycles.",
+			"valueSize": 1,
+			"defaultValue": 1,
 			"allowManualEntry": false,
 			"options": [
 				{
@@ -406,7 +427,7 @@
 		},
 		{
 			"#": "60",
-			"$if": "firmwareVersion < 1.1",
+			"$if": "firmwareVersion < 1.0.1",
 			"label": "Default LED1 Color While On",
 			"description": "Uses a scaled hue value (realHue / 360 * 254).",
 			"valueSize": 1,
@@ -475,12 +496,13 @@
 			"#": "60",
 			"$import": "templates/inovelli_templates.json#hue_color_wheel_sync_95",
 			"label": "Default LED1 Color While On",
+			"description": "Uses a scaled hue value (realHue / 360 * 254). White is 0, red is 1, and 255 follows the default bar color.",
 			"valueSize": 1,
 			"defaultValue": 255
 		},
 		{
 			"#": "61",
-			"$if": "firmwareVersion < 1.1",
+			"$if": "firmwareVersion < 1.0.1",
 			"label": "Default LED1 Color While Off",
 			"description": "Uses a scaled hue value (realHue / 360 * 254).",
 			"valueSize": 1,
@@ -549,6 +571,7 @@
 			"#": "61",
 			"$import": "templates/inovelli_templates.json#hue_color_wheel_sync_96",
 			"label": "Default LED1 Color While Off",
+			"description": "Uses a scaled hue value (realHue / 360 * 254). White is 0, red is 1, and 255 follows the default bar color.",
 			"valueSize": 1,
 			"defaultValue": 255
 		},
@@ -589,9 +612,10 @@
 		},
 		{
 			"#": "65",
-			//This is needed because $import above includes "$if": "firmwareVersion < 1.1"
+			//This is needed because $import above includes "$if": "firmwareVersion < 1.0.1"
 			"$import": "templates/inovelli_templates.json#hue_color_wheel_sync_95",
 			"label": "Default LED2 Color While On",
+			"description": "Uses a scaled hue value (realHue / 360 * 254). White is 0, red is 1, and 255 follows the default bar color.",
 			"valueSize": 1,
 			"defaultValue": 255
 		},
@@ -602,9 +626,10 @@
 		},
 		{
 			"#": "66",
-			//This is needed because $import above includes "$if": "firmwareVersion < 1.1"
+			//This is needed because $import above includes "$if": "firmwareVersion < 1.0.1"
 			"$import": "templates/inovelli_templates.json#hue_color_wheel_sync_96",
 			"label": "Default LED2 Color While Off",
+			"description": "Uses a scaled hue value (realHue / 360 * 254). White is 0, red is 1, and 255 follows the default bar color.",
 			"valueSize": 1,
 			"defaultValue": 255
 		},
@@ -645,9 +670,10 @@
 		},
 		{
 			"#": "70",
-			//This is needed because $import above includes "$if": "firmwareVersion < 1.1"
+			//This is needed because $import above includes "$if": "firmwareVersion < 1.0.1"
 			"$import": "templates/inovelli_templates.json#hue_color_wheel_sync_95",
 			"label": "Default LED3 Color While On",
+			"description": "Uses a scaled hue value (realHue / 360 * 254). White is 0, red is 1, and 255 follows the default bar color.",
 			"valueSize": 1,
 			"defaultValue": 255
 		},
@@ -658,9 +684,10 @@
 		},
 		{
 			"#": "71",
-			//This is needed because $import above includes "$if": "firmwareVersion < 1.1"
+			//This is needed because $import above includes "$if": "firmwareVersion < 1.0.1"
 			"$import": "templates/inovelli_templates.json#hue_color_wheel_sync_96",
 			"label": "Default LED3 Color While Off",
+			"description": "Uses a scaled hue value (realHue / 360 * 254). White is 0, red is 1, and 255 follows the default bar color.",
 			"valueSize": 1,
 			"defaultValue": 255
 		},
@@ -701,9 +728,10 @@
 		},
 		{
 			"#": "75",
-			//This is needed because $import above includes "$if": "firmwareVersion < 1.1"
+			//This is needed because $import above includes "$if": "firmwareVersion < 1.0.1"
 			"$import": "templates/inovelli_templates.json#hue_color_wheel_sync_95",
 			"label": "Default LED4 Color While On",
+			"description": "Uses a scaled hue value (realHue / 360 * 254). White is 0, red is 1, and 255 follows the default bar color.",
 			"valueSize": 1,
 			"defaultValue": 255
 		},
@@ -714,9 +742,10 @@
 		},
 		{
 			"#": "76",
-			//This is needed because $import above includes "$if": "firmwareVersion < 1.1"
+			//This is needed because $import above includes "$if": "firmwareVersion < 1.0.1"
 			"$import": "templates/inovelli_templates.json#hue_color_wheel_sync_96",
 			"label": "Default LED4 Color While Off",
+			"description": "Uses a scaled hue value (realHue / 360 * 254). White is 0, red is 1, and 255 follows the default bar color.",
 			"valueSize": 1,
 			"defaultValue": 255
 		},
@@ -757,9 +786,10 @@
 		},
 		{
 			"#": "80",
-			//This is needed because $import above includes "$if": "firmwareVersion < 1.1"
+			//This is needed because $import above includes "$if": "firmwareVersion < 1.0.1"
 			"$import": "templates/inovelli_templates.json#hue_color_wheel_sync_95",
 			"label": "Default LED5 Color While On",
+			"description": "Uses a scaled hue value (realHue / 360 * 254). White is 0, red is 1, and 255 follows the default bar color.",
 			"valueSize": 1,
 			"defaultValue": 255
 		},
@@ -770,9 +800,10 @@
 		},
 		{
 			"#": "81",
-			//This is needed because $import above includes "$if": "firmwareVersion < 1.1"
+			//This is needed because $import above includes "$if": "firmwareVersion < 1.0.1"
 			"$import": "templates/inovelli_templates.json#hue_color_wheel_sync_96",
 			"label": "Default LED5 Color While Off",
+			"description": "Uses a scaled hue value (realHue / 360 * 254). White is 0, red is 1, and 255 follows the default bar color.",
 			"valueSize": 1,
 			"defaultValue": 255
 		},
@@ -813,9 +844,10 @@
 		},
 		{
 			"#": "85",
-			//This is needed because $import above includes "$if": "firmwareVersion < 1.1"
+			//This is needed because $import above includes "$if": "firmwareVersion < 1.0.1"
 			"$import": "templates/inovelli_templates.json#hue_color_wheel_sync_95",
 			"label": "Default LED6 Color While On",
+			"description": "Uses a scaled hue value (realHue / 360 * 254). White is 0, red is 1, and 255 follows the default bar color.",
 			"valueSize": 1,
 			"defaultValue": 255
 		},
@@ -826,9 +858,10 @@
 		},
 		{
 			"#": "86",
-			//This is needed because $import above includes "$if": "firmwareVersion < 1.1"
+			//This is needed because $import above includes "$if": "firmwareVersion < 1.0.1"
 			"$import": "templates/inovelli_templates.json#hue_color_wheel_sync_96",
 			"label": "Default LED6 Color While Off",
+			"description": "Uses a scaled hue value (realHue / 360 * 254). White is 0, red is 1, and 255 follows the default bar color.",
 			"valueSize": 1,
 			"defaultValue": 255
 		},
@@ -869,9 +902,10 @@
 		},
 		{
 			"#": "90",
-			//This is needed because $import above includes "$if": "firmwareVersion < 1.1"
+			//This is needed because $import above includes "$if": "firmwareVersion < 1.0.1"
 			"$import": "templates/inovelli_templates.json#hue_color_wheel_sync_95",
 			"label": "Default LED7 Color While On",
+			"description": "Uses a scaled hue value (realHue / 360 * 254). White is 0, red is 1, and 255 follows the default bar color.",
 			"valueSize": 1,
 			"defaultValue": 255
 		},
@@ -882,9 +916,10 @@
 		},
 		{
 			"#": "91",
-			//This is needed because $import above includes "$if": "firmwareVersion < 1.1"
+			//This is needed because $import above includes "$if": "firmwareVersion < 1.0.1"
 			"$import": "templates/inovelli_templates.json#hue_color_wheel_sync_96",
 			"label": "Default LED7 Color While Off",
+			"description": "Uses a scaled hue value (realHue / 360 * 254). White is 0, red is 1, and 255 follows the default bar color.",
 			"valueSize": 1,
 			"defaultValue": 255
 		},
@@ -998,9 +1033,48 @@
 			"description": "Send different scene numbers when the Aux switch is clicked"
 		},
 		{
+			"#": "129",
+			"label": "Fan Breeze Mode",
+			"description": "Sets a timed sequence of fan speeds. Use the Inovelli Breeze Mode Calculator to choose a value.",
+			"valueSize": 4,
+			"minValue": 0,
+			"maxValue": 4294967295,
+			"defaultValue": 0,
+			"unsigned": true,
+			"options": [
+				{
+					"label": "Disabled",
+					"value": 0
+				}
+			]
+		},
+		{
 			"#": "130",
+			"$if": "firmwareVersion < 1.0.1",
 			"$import": "~/templates/master_template.json#base_enable_disable",
 			"label": "Group 7: Enable"
+		},
+		{
+			"#": "130",
+			"label": "Group 7: Enable",
+			"description": "Value 1 cycles through the presets and Off. Set 2 and tap Config to toggle the associated fan.",
+			"valueSize": 1,
+			"defaultValue": 0,
+			"allowManualEntry": false,
+			"options": [
+				{
+					"label": "Disable",
+					"value": 0
+				},
+				{
+					"label": "Cycle presets and off",
+					"value": 1
+				},
+				{
+					"label": "Toggle associated fan",
+					"value": 2
+				}
+			]
 		},
 		{
 			"#": "131",
@@ -1083,6 +1157,44 @@
 			"$import": "~/templates/master_template.json#base_enable_disable_inverted",
 			"label": "Double-Tap Config to Clear Notification",
 			"defaultValue": 0
+		},
+		{
+			"#": "163",
+			"label": "Fan LED Level Display Mode",
+			"description": "Selects how the LED bar shows fan level. Values 1-9 show that many speeds.",
+			"valueSize": 1,
+			"minValue": 0,
+			"maxValue": 10,
+			"defaultValue": 10,
+			"options": [
+				{
+					"label": "Matches dimmer switches",
+					"value": 0
+				},
+				{
+					"label": "3 speeds for neutral, 2 speeds for non-neutral",
+					"value": 10
+				}
+			]
+		},
+		{
+			"#": "240",
+			"$if": "firmwareVersion >= 1.0.1",
+			"label": "Factory Reset",
+			"valueSize": 4,
+			"defaultValue": 0,
+			"destructive": true,
+			"allowManualEntry": false,
+			"options": [
+				{
+					"label": "Default",
+					"value": 0
+				},
+				{
+					"label": "Perform a factory reset",
+					"value": 120935937
+				}
+			]
 		}
 	],
 	"scenes": {
@@ -1094,6 +1206,15 @@
 		},
 		"3": {
 			"label": "Config Button"
+		},
+		"4": {
+			"label": "Aux Lower Paddle"
+		},
+		"5": {
+			"label": "Aux Upper Paddle"
+		},
+		"6": {
+			"label": "Aux Config Button"
 		}
 	},
 	"metadata": {
