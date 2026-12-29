@@ -60,7 +60,7 @@
 		]
 	},
 	"hue_color_wheel_sync_95": {
-		"description": "Uses a scaled hue value (realHue / 360 * 254).",
+		"description": "Uses a scaled hue value (realHue / 360 * 254). White is 0, red is 1, and 255 follows the default bar color.",
 		"minValue": 0,
 		"maxValue": 255,
 		"unsigned": true,
@@ -124,7 +124,7 @@
 		]
 	},
 	"hue_color_wheel_sync_96": {
-		"description": "Uses a scaled hue value (realHue / 360 * 254).",
+		"description": "Uses a scaled hue value (realHue / 360 * 254). White is 0, red is 1, and 255 follows the default bar color.",
 		"minValue": 0,
 		"maxValue": 255,
 		"unsigned": true,

@@ -496,7 +496,6 @@
 			"#": "60",
 			"$import": "templates/inovelli_templates.json#hue_color_wheel_sync_95",
 			"label": "Default LED1 Color While On",
-			"description": "Uses a scaled hue value (realHue / 360 * 254). White is 0, red is 1, and 255 follows the default bar color.",
 			"valueSize": 1,
 			"defaultValue": 255
 		},
@@ -571,7 +570,6 @@
 			"#": "61",
 			"$import": "templates/inovelli_templates.json#hue_color_wheel_sync_96",
 			"label": "Default LED1 Color While Off",
-			"description": "Uses a scaled hue value (realHue / 360 * 254). White is 0, red is 1, and 255 follows the default bar color.",
 			"valueSize": 1,
 			"defaultValue": 255
 		},
@@ -615,7 +613,6 @@
 			//This is needed because $import above includes "$if": "firmwareVersion < 1.0.1"
 			"$import": "templates/inovelli_templates.json#hue_color_wheel_sync_95",
 			"label": "Default LED2 Color While On",
-			"description": "Uses a scaled hue value (realHue / 360 * 254). White is 0, red is 1, and 255 follows the default bar color.",
 			"valueSize": 1,
 			"defaultValue": 255
 		},
@@ -629,7 +626,6 @@
 			//This is needed because $import above includes "$if": "firmwareVersion < 1.0.1"
 			"$import": "templates/inovelli_templates.json#hue_color_wheel_sync_96",
 			"label": "Default LED2 Color While Off",
-			"description": "Uses a scaled hue value (realHue / 360 * 254). White is 0, red is 1, and 255 follows the default bar color.",
 			"valueSize": 1,
 			"defaultValue": 255
 		},
@@ -673,7 +669,6 @@
 			//This is needed because $import above includes "$if": "firmwareVersion < 1.0.1"
 			"$import": "templates/inovelli_templates.json#hue_color_wheel_sync_95",
 			"label": "Default LED3 Color While On",
-			"description": "Uses a scaled hue value (realHue / 360 * 254). White is 0, red is 1, and 255 follows the default bar color.",
 			"valueSize": 1,
 			"defaultValue": 255
 		},
@@ -687,7 +682,6 @@
 			//This is needed because $import above includes "$if": "firmwareVersion < 1.0.1"
 			"$import": "templates/inovelli_templates.json#hue_color_wheel_sync_96",
 			"label": "Default LED3 Color While Off",
-			"description": "Uses a scaled hue value (realHue / 360 * 254). White is 0, red is 1, and 255 follows the default bar color.",
 			"valueSize": 1,
 			"defaultValue": 255
 		},
@@ -731,7 +725,6 @@
 			//This is needed because $import above includes "$if": "firmwareVersion < 1.0.1"
 			"$import": "templates/inovelli_templates.json#hue_color_wheel_sync_95",
 			"label": "Default LED4 Color While On",
-			"description": "Uses a scaled hue value (realHue / 360 * 254). White is 0, red is 1, and 255 follows the default bar color.",
 			"valueSize": 1,
 			"defaultValue": 255
 		},
@@ -745,7 +738,6 @@
 			//This is needed because $import above includes "$if": "firmwareVersion < 1.0.1"
 			"$import": "templates/inovelli_templates.json#hue_color_wheel_sync_96",
 			"label": "Default LED4 Color While Off",
-			"description": "Uses a scaled hue value (realHue / 360 * 254). White is 0, red is 1, and 255 follows the default bar color.",
 			"valueSize": 1,
 			"defaultValue": 255
 		},
@@ -789,7 +781,6 @@
 			//This is needed because $import above includes "$if": "firmwareVersion < 1.0.1"
 			"$import": "templates/inovelli_templates.json#hue_color_wheel_sync_95",
 			"label": "Default LED5 Color While On",
-			"description": "Uses a scaled hue value (realHue / 360 * 254). White is 0, red is 1, and 255 follows the default bar color.",
 			"valueSize": 1,
 			"defaultValue": 255
 		},
@@ -803,7 +794,6 @@
 			//This is needed because $import above includes "$if": "firmwareVersion < 1.0.1"
 			"$import": "templates/inovelli_templates.json#hue_color_wheel_sync_96",
 			"label": "Default LED5 Color While Off",
-			"description": "Uses a scaled hue value (realHue / 360 * 254). White is 0, red is 1, and 255 follows the default bar color.",
 			"valueSize": 1,
 			"defaultValue": 255
 		},
@@ -847,7 +837,6 @@
 			//This is needed because $import above includes "$if": "firmwareVersion < 1.0.1"
 			"$import": "templates/inovelli_templates.json#hue_color_wheel_sync_95",
 			"label": "Default LED6 Color While On",
-			"description": "Uses a scaled hue value (realHue / 360 * 254). White is 0, red is 1, and 255 follows the default bar color.",
 			"valueSize": 1,
 			"defaultValue": 255
 		},
@@ -861,7 +850,6 @@
 			//This is needed because $import above includes "$if": "firmwareVersion < 1.0.1"
 			"$import": "templates/inovelli_templates.json#hue_color_wheel_sync_96",
 			"label": "Default LED6 Color While Off",
-			"description": "Uses a scaled hue value (realHue / 360 * 254). White is 0, red is 1, and 255 follows the default bar color.",
 			"valueSize": 1,
 			"defaultValue": 255
 		},
@@ -905,7 +893,6 @@
 			//This is needed because $import above includes "$if": "firmwareVersion < 1.0.1"
 			"$import": "templates/inovelli_templates.json#hue_color_wheel_sync_95",
 			"label": "Default LED7 Color While On",
-			"description": "Uses a scaled hue value (realHue / 360 * 254). White is 0, red is 1, and 255 follows the default bar color.",
 			"valueSize": 1,
 			"defaultValue": 255
 		},
@@ -919,7 +906,6 @@
 			//This is needed because $import above includes "$if": "firmwareVersion < 1.0.1"
 			"$import": "templates/inovelli_templates.json#hue_color_wheel_sync_96",
 			"label": "Default LED7 Color While Off",
-			"description": "Uses a scaled hue value (realHue / 360 * 254). White is 0, red is 1, and 255 follows the default bar color.",
 			"valueSize": 1,
 			"defaultValue": 255
 		},
