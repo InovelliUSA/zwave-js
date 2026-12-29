@@ -93,7 +93,8 @@
 		{
 			"#": "3",
 			"$import": "templates/inovelli_templates.json#dimming_speed_0_255_sync_1",
-			"label": "Ramp Rate - Off to On (Remote)"
+			"label": "Ramp Rate - Off to On (Remote)",
+			"defaultValue": 0
 		},
 		{
 			"#": "4",
